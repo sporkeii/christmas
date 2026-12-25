@@ -1,0 +1,982 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>for russel ♡</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Parisienne&display=swap');
+
+:root {
+  --red: #761b2b;
+  --wine: #3c0b17;
+  --dark: #21070e;
+  --gold: #e8c77d;
+  --cream: #fff0d5;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: radial-gradient(
+    ellipse at top,
+    #702332,
+    var(--wine) 65%,
+    var(--dark)
+  );
+  color: var(--cream);
+  font-family: Georgia, serif;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image: radial-gradient(
+    #e8c77d 1px,
+    transparent 1px
+  );
+  background-size: 35px 35px;
+  opacity: .13;
+  z-index: 0;
+}
+
+/* CHRISTMAS LIGHTS */
+
+.lights {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 45px;
+  border-top: 2px solid #b58b49;
+  z-index: 5;
+}
+
+.lights span {
+  position: absolute;
+  top: 0;
+  width: 9px;
+  height: 13px;
+  border-radius: 50%;
+  background: #ffe6a3;
+  box-shadow: 0 0 15px #ffcf69;
+  animation: glow 1.5s infinite alternate;
+}
+
+@keyframes glow {
+  from { opacity: .5; }
+  to {
+    opacity: 1;
+    box-shadow: 0 0 25px #ffe6a3;
+  }
+}
+
+/* NAVIGATION */
+
+nav {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 22px;
+  margin: 35px auto;
+  padding: 15px;
+  width: 90%;
+  max-width: 700px;
+  border: 1px solid var(--gold);
+  border-radius: 40px;
+  background: #290911cc;
+}
+
+nav a {
+  color: var(--cream);
+  text-decoration: none;
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+nav a:hover {
+  color: var(--gold);
+}
+
+/* HERO */
+
+.hero {
+  min-height: 680px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  padding: 60px 20px;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.subtitle {
+  color: var(--gold);
+  letter-spacing: 5px;
+  font-size: 11px;
+  text-transform: uppercase;
+}
+
+h1 {
+  font-family: 'Parisienne', cursive;
+  font-size: clamp(55px, 12vw, 100px);
+  line-height: 1.1;
+  color: #ffe7b5;
+  text-shadow: 0 0 25px #e8c77d88;
+  margin: 25px 0;
+}
+
+.hero p {
+  font-size: 15px;
+  letter-spacing: 1px;
+}
+
+/* CHRISTMAS TREE */
+
+.tree {
+  position: relative;
+  width: 180px;
+  height: 200px;
+  margin: 35px auto 10px;
+}
+
+.tree-top {
+  position: absolute;
+  top: -12px;
+  left: 78px;
+  color: var(--gold);
+  font-size: 28px;
+  z-index: 3;
+}
+
+.branch {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 0;
+  border-left: solid transparent;
+  border-right: solid transparent;
+  border-bottom: solid #176044;
+  filter: drop-shadow(0 4px 3px #120609);
+}
+
+.branch.one {
+  top: 15px;
+  border-left-width: 45px;
+  border-right-width: 45px;
+  border-bottom-width: 65px;
+}
+
+.branch.two {
+  top: 55px;
+  border-left-width: 65px;
+  border-right-width: 65px;
+  border-bottom-width: 75px;
+}
+
+.branch.three {
+  top: 100px;
+  border-left-width: 85px;
+  border-right-width: 85px;
+  border-bottom-width: 90px;
+}
+
+.trunk {
+  position: absolute;
+  top: 170px;
+  left: 76px;
+  width: 28px;
+  height: 30px;
+  background: #754126;
+}
+
+.ornament {
+  position: absolute;
+  z-index: 2;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--gold);
+  box-shadow: 0 0 9px #ffe2a1;
+}
+
+.o1 { top: 75px; left: 55px; }
+.o2 { top: 105px; right: 45px; }
+.o3 { top: 145px; left: 42px; }
+.o4 { top: 150px; right: 35px; }
+.o5 { top: 120px; left: 90px; }
+
+/* CORRECTED CHRISTMAS PRESENT */
+
+.present {
+  position: relative;
+  width: 145px;
+  height: 105px;
+  margin: 35px auto;
+  background: linear-gradient(
+    135deg,
+    #a92b3b,
+    #5b1020
+  );
+  border: 2px solid var(--gold);
+  box-shadow: 0 12px 30px #0007;
+  animation: float 3s infinite ease-in-out;
+  overflow: visible;
+  isolation: isolate;
+}
+
+/* VERTICAL RIBBON */
+
+.present::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 23px;
+  background: linear-gradient(
+    90deg,
+    #bd9145,
+    #ffe6a0,
+    #bd9145
+  );
+  z-index: 1;
+}
+
+/* HORIZONTAL RIBBON */
+
+.present::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  height: 18px;
+  background: linear-gradient(
+    180deg,
+    #ffe6a0,
+    #bd9145
+  );
+  z-index: 2;
+}
+
+/* BOW CENTER */
+
+.bow {
+  position: absolute;
+  z-index: 4;
+  top: -27px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 22px;
+  height: 17px;
+  background: linear-gradient(
+    135deg,
+    #ffe6a0,
+    #bd9145
+  );
+  border-radius: 50%;
+}
+
+/* LEFT BOW LOOP */
+
+.bow::before {
+  content: "";
+  position: absolute;
+  width: 48px;
+  height: 28px;
+  top: -9px;
+  left: -39px;
+  border: 7px solid #e8c77d;
+  border-radius: 50% 50% 15% 50%;
+  transform: rotate(-25deg);
+}
+
+/* RIGHT BOW LOOP */
+
+.bow::after {
+  content: "";
+  position: absolute;
+  width: 48px;
+  height: 28px;
+  top: -9px;
+  left: 11px;
+  border: 7px solid #e8c77d;
+  border-radius: 50% 50% 50% 15%;
+  transform: rotate(25deg);
+}
+
+@keyframes float {
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* BUTTONS */
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.gold-button {
+  padding: 15px 30px;
+  color: var(--cream);
+  border: 1px solid var(--gold);
+  border-radius: 40px;
+  background: linear-gradient(
+    135deg,
+    #8c293a,
+    #490e1d
+  );
+  box-shadow: 0 0 20px #e8c77d33;
+  transition: .3s;
+  letter-spacing: 1px;
+}
+
+.gold-button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0 25px #e8c77d88;
+}
+
+#surprise {
+  display: none;
+  margin: 25px auto;
+  max-width: 400px;
+  padding: 20px;
+  border: 1px dashed var(--gold);
+  border-radius: 15px;
+  background: #260810;
+  line-height: 1.7;
+}
+
+/* GENERAL SECTIONS */
+
+section {
+  position: relative;
+  z-index: 1;
+  padding: 85px 20px;
+  scroll-margin-top: 30px;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+}
+
+.heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.heading small {
+  color: var(--gold);
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+h2 {
+  font-size: clamp(30px, 6vw, 48px);
+  color: #ffe5ae;
+  margin: 15px 0;
+  font-weight: normal;
+}
+
+.heading p {
+  color: #d9bda4;
+  font-size: 14px;
+}
+
+/* LETTER */
+
+.letter {
+  background: linear-gradient(
+    145deg,
+    #651b2b,
+    #310b15
+  );
+  border: 1px solid var(--gold);
+  border-radius: 18px;
+  padding: 40px;
+  line-height: 2;
+  font-size: 17px;
+  white-space: pre-line;
+  box-shadow: 0 15px 40px #0005;
+}
+
+.edit {
+  outline: none;
+  cursor: text;
+}
+
+.edit:focus {
+  background: #ffffff0b;
+  border-bottom: 1px dashed var(--gold);
+}
+
+.hint {
+  text-align: center;
+  color: #c9a989;
+  font-size: 12px;
+  margin-top: 15px;
+}
+
+/* PHOTO GALLERY */
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.photo-card {
+  background: #4b101c;
+  border: 1px solid var(--gold);
+  padding: 9px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px #0005;
+}
+
+.photo-frame {
+  aspect-ratio: 4 / 5;
+  background: linear-gradient(
+    145deg,
+    #8b3541,
+    #2c0b14
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 6px;
+  text-align: center;
+  color: var(--gold);
+}
+
+.photo-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: none;
+}
+
+.photo-frame span {
+  padding: 10px;
+  line-height: 2;
+}
+
+.photo-card input[type="file"] {
+  width: 100%;
+  font-size: 10px;
+  color: var(--gold);
+  margin-top: 10px;
+}
+
+.caption {
+  width: 100%;
+  margin-top: 10px;
+  padding: 8px 2px;
+  text-align: center;
+  color: var(--cream);
+  background: transparent;
+  border: none;
+  border-bottom: 1px dashed #b98b4b;
+  font-style: italic;
+}
+
+/* LITTLE THINGS */
+
+.notes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.note {
+  background: linear-gradient(
+    145deg,
+    #702232,
+    #3a0d17
+  );
+  border: 1px solid var(--gold);
+  border-radius: 15px;
+  padding: 25px 15px;
+  text-align: center;
+  line-height: 1.7;
+}
+
+.note .emoji {
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+/* FINAL */
+
+.final {
+  text-align: center;
+}
+
+.final h2 {
+  font-family: 'Parisienne', cursive;
+  font-size: clamp(45px, 10vw, 75px);
+}
+
+footer {
+  text-align: center;
+  padding: 30px 15px;
+  color: #c9a989;
+  font-size: 12px;
+  border-top: 1px solid #b98b4b44;
+}
+
+/* FALLING SNOW */
+
+.snowflake {
+  position: fixed;
+  top: -20px;
+  color: #fff1d5;
+  pointer-events: none;
+  z-index: 20;
+  animation: snowfall linear forwards;
+}
+
+@keyframes snowfall {
+  to {
+    transform: translateY(110vh) rotate(360deg);
+    opacity: .1;
+  }
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media(max-width:650px) {
+  nav {
+    gap: 13px;
+    padding: 13px 10px;
+  }
+
+  nav a {
+    font-size: 11px;
+  }
+
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .notes {
+    grid-template-columns: 1fr;
+  }
+
+  .letter {
+    padding: 25px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="lights" id="lights"></div>
+
+<!-- NAVIGATION -->
+
+<nav>
+  <a href="#home">✦ home</a>
+  <a href="#letter">letter</a>
+  <a href="#memories">memories</a>
+  <a href="#little">little things</a>
+  <a href="#final">♡</a>
+</nav>
+
+<!-- HOME -->
+
+<header class="hero" id="home">
+
+  <div class="hero-content">
+
+    <div class="subtitle">
+      a little christmas surprise
+    </div>
+
+    <h1>
+      merry christmas,<br>
+      russel.
+    </h1>
+
+    <p>
+      i made you something. don't judge the website. &gt;.&lt;
+    </p>
+
+    <!-- CSS CHRISTMAS TREE -->
+
+    <div class="tree">
+
+      <div class="tree-top">★</div>
+
+      <div class="branch one"></div>
+      <div class="branch two"></div>
+      <div class="branch three"></div>
+
+      <div class="trunk"></div>
+
+      <div class="ornament o1"></div>
+      <div class="ornament o2"></div>
+      <div class="ornament o3"></div>
+      <div class="ornament o4"></div>
+      <div class="ornament o5"></div>
+
+    </div>
+
+    <!-- CSS GIFT -->
+
+    <div class="present">
+      <div class="bow"></div>
+    </div>
+
+    <button
+      class="gold-button"
+      onclick="openGift()"
+    >
+      ✦ click to open ♡
+    </button>
+
+    <div id="surprise">
+      surprise!! you have officially received
+      one (1) website. please handle with care. ♡
+    </div>
+
+  </div>
+
+</header>
+
+<!-- LETTER -->
+
+<section id="letter">
+
+  <div class="container">
+
+    <div class="heading">
+
+      <small>a note, just for you</small>
+
+      <h2>a little letter ♡</h2>
+
+      <p>
+        the not-so-secret sentimental part.
+      </p>
+
+    </div>
+
+    <div class="letter edit" contenteditable="true">
+
+merry christmas, love!
+
+i wanted to make something a little special for you this christmas. it's not much, but i hope it makes you smile.
+
+thank you for being you, for the laughs, the little moments, and all the things that make my days better. i'm really glad i get to make memories with you, and i hope we get to make plenty more.
+
+i hope your christmas is full of good things, good food, and absolutely no annoying interruptions to your pc time. you deserve it. :)
+
+i love you. ♡
+
+    </div>
+
+    <p class="hint">
+      psst... you can tap the letter to edit it!
+    </p>
+
+  </div>
+
+</section>
+
+<!-- MEMORIES -->
+
+<section id="memories">
+
+  <div class="container">
+
+    <div class="heading">
+
+      <small>little moments, kept close</small>
+
+      <h2>our memories</h2>
+
+      <p>
+        some moments i'd like to keep forever.
+      </p>
+
+    </div>
+
+    <div class="gallery" id="gallery"></div>
+
+    <p class="hint">
+      add your pictures and customize the captions!
+    </p>
+
+  </div>
+
+</section>
+
+<!-- LITTLE THINGS -->
+
+<section id="little">
+
+  <div class="container">
+
+    <div class="heading">
+
+      <small>just a few things</small>
+
+      <h2>little things i like about you</h2>
+
+    </div>
+
+    <div class="notes">
+
+      <div class="note">
+
+        <div class="emoji">☕</div>
+
+        <p class="edit" contenteditable="true">
+          the way you make ordinary days better.
+        </p>
+
+      </div>
+
+      <div class="note">
+
+        <div class="emoji">🎮</div>
+
+        <p class="edit" contenteditable="true">
+          your dedication to your games. truly, a professional.
+        </p>
+
+      </div>
+
+      <div class="note">
+
+        <div class="emoji">✨</div>
+
+        <p class="edit" contenteditable="true">
+          all the little things you do that make me happy.
+        </p>
+
+      </div>
+
+    </div>
+
+    <p class="hint">
+      you can edit all three messages!
+    </p>
+
+  </div>
+
+</section>
+
+<!-- FINAL -->
+
+<section class="final" id="final">
+
+  <div class="container">
+
+    <div class="heading">
+
+      <small>one last thing</small>
+
+      <h2>for you, love ♡</h2>
+
+    </div>
+
+    <p style="line-height:2">
+      merry christmas, russel.<br>
+      i'm really happy you're in my life.
+    </p>
+
+    <br>
+
+    <p style="color:#d8b98d">
+      now go enjoy your present.<br>
+      (yes, the website counts.)
+    </p>
+
+    <br>
+
+    ✦　❄　♡　❄　✦
+
+  </div>
+
+</section>
+
+<footer>
+  made with love, a little gold glitter,
+  and probably too many christmas decorations. ♡
+</footer>
+
+<script>
+
+// CHRISTMAS LIGHTS
+
+const lights = document.getElementById("lights");
+
+for (let i = 0; i < 14; i++) {
+
+  const bulb = document.createElement("span");
+
+  bulb.style.left = (i * 7.5 + 2) + "%";
+  bulb.style.animationDelay = Math.random() + "s";
+
+  lights.appendChild(bulb);
+
+}
+
+// GIFT INTERACTION
+
+function openGift() {
+
+  const surprise = document.getElementById("surprise");
+
+  surprise.style.display = "block";
+
+  surprise.scrollIntoView({
+    behavior: "smooth",
+    block: "nearest"
+  });
+
+}
+
+// PHOTO GALLERY
+
+const gallery = document.getElementById("gallery");
+
+const captions = [
+  "a favourite moment",
+  "one for the camera",
+  "this makes me smile",
+  "our little memory",
+  "a very good day",
+  "one to keep",
+  "my favourite people"
+];
+
+for (let i = 0; i < 7; i++) {
+
+  const card = document.createElement("div");
+
+  card.className = "photo-card";
+
+  card.innerHTML = `
+    <div class="photo-frame">
+
+      <img alt="memory">
+
+      <span>
+        ✧<br>
+        memory ${i + 1}<br>
+        your photo goes here
+      </span>
+
+    </div>
+
+    <input type="file" accept="image/*">
+
+    <input
+      class="caption"
+      value="${captions[i]}"
+      aria-label="Photo caption"
+    >
+  `;
+
+  const fileInput = card.querySelector(
+    'input[type="file"]'
+  );
+
+  const img = card.querySelector("img");
+
+  const placeholder = card.querySelector("span");
+
+  fileInput.addEventListener("change", function() {
+
+    const file = this.files[0];
+
+    if (!file) return;
+
+    const reader = new FileReader();
+
+    reader.onload = function(event) {
+
+      img.src = event.target.result;
+
+      img.style.display = "block";
+
+      placeholder.style.display = "none";
+
+    };
+
+    reader.readAsDataURL(file);
+
+  });
+
+  gallery.appendChild(card);
+
+}
+
+// FALLING SNOW
+
+function makeSnow() {
+
+  const snow = document.createElement("div");
+
+  snow.className = "snowflake";
+
+  snow.textContent = [
+    "❄",
+    "✧",
+    "❅"
+  ][Math.floor(Math.random() * 3)];
+
+  snow.style.left = Math.random() * 100 + "vw";
+
+  snow.style.fontSize =
+    (10 + Math.random() * 12) + "px";
+
+  const duration = 6 + Math.random() * 7;
+
+  snow.style.animationDuration = duration + "s";
+
+  document.body.appendChild(snow);
+
+  setTimeout(() => {
+    snow.remove();
+  }, duration * 1000);
+
+}
+
+setInterval(makeSnow, 350);
+
+</script>
+
+</body>
+</html>
